@@ -1,0 +1,1 @@
+CREATE TABLE Employee (ID INT, Name VARCHAR(50)); 
